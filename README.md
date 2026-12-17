@@ -6,9 +6,9 @@ No matter what she does, she cannot feel happy.
 <img width="292" height="194" alt="image" src="https://github.com/user-attachments/assets/16915b45-fef5-42cf-8d93-9ceff7aa26db" />
 <img width="192" height="207" alt="image" src="https://github.com/user-attachments/assets/844f5b21-b544-4505-8571-d837c9632356" />
 
-He tells her she needs to bring him **The 7 Healing Crystals** so he can heal her, as her energy across all 7 energy colors is completely depleted. 
+He tells her she needs to bring him **The 7 Healing Crystals** so he can heal her, as her energy across all 7 Energy Colors is completely depleted. 
 
-A **Crystal** is needed to restore each energy color:
+A **Crystal** is needed to restore each Energy Color:
 
 <img width="117" height="117" alt="image" src="https://github.com/user-attachments/assets/ecc7e906-ac55-4e05-83ad-7ddd9d165ea9" />
 <img width="91" height="96" alt="image" src="https://github.com/user-attachments/assets/2334d179-b9b3-4c8c-9b48-dff48edf9641" />
