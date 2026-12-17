@@ -23,3 +23,13 @@ The wizard gives the protagonist a **Sword** to use during her dangerous adventu
 The protagonist goes on the adventure to collect **The 7 Healing Crystals**.
 
 The wizard then uses these **Crystals** to heal the protagonist.
+
+## Credits
+### Mentor: Malaury Bauthier
+### Images
+Crystals: Mariam Ahmed
+Sad girl: https://static.vecteezy.com/system/resources/previews/078/890/314/non_2x/cartoon-8-bit-lady-girl-woman-female-sad-cry-sick-depress-unhappy-retro-design-vector.jpg
+Wizard: https://www.shutterstock.com/image-vector/pixel-art-wizard-hat-game-600w-2553600061.jpg
+### Story
+Concept: Mariam Ahmed
+
