@@ -20,7 +20,7 @@ A **Crystal** is needed to restore each Energy Color:
 
 The wizard gives the protagonist a **Mighty Sword** to use during her dangerous adventure. 
 
-The protagonist goes on the adventure to collect **The 7 Healing Crystals**.
+The protagonist goes on an adventure to collect **The 7 Healing Crystals**.
 
 The wizard then uses these **Crystals** to heal the protagonist.
 
