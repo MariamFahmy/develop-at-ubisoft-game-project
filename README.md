@@ -1,5 +1,8 @@
 # The 7 Healing Crystals
-A young woman meets a wizard to heal her as she has been feeling very sad all the time, no matter what she does, she cannot feel happy.
+A young woman meets a wizard to heal her as she has been feeling very sad all the time. 
+
+No matter what she does, she cannot feel happy.
+
 <img width="292" height="194" alt="image" src="https://github.com/user-attachments/assets/16915b45-fef5-42cf-8d93-9ceff7aa26db" />
 <img width="192" height="207" alt="image" src="https://github.com/user-attachments/assets/844f5b21-b544-4505-8571-d837c9632356" />
 
