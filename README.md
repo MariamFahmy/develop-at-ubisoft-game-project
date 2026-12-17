@@ -18,7 +18,7 @@ A **Crystal** is needed to restore each energy color:
 <img width="117" height="117" alt="image" src="https://github.com/user-attachments/assets/48df401a-3cb7-40f6-a95b-72d181d31e40" />
 <img width="117" height="117" alt="image" src="https://github.com/user-attachments/assets/d816bc00-60eb-44b9-814a-f1bc94609ce4" />
 
-The wizard gives the protagonist a **Sword** to use during her dangerous adventure. 
+The wizard gives the protagonist a **Mighty Sword** to use during her dangerous adventure. 
 
 The protagonist goes on the adventure to collect **The 7 Healing Crystals**.
 
