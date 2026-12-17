@@ -25,9 +25,10 @@ The protagonist goes on the adventure to collect **The 7 Healing Crystals**.
 The wizard then uses these **Crystals** to heal the protagonist.
 
 ## Credits
-### Mentor: Malaury Bauthier
-### Story
-Concept: Mariam Ahmed
+### Mentor:
+### Malaury Bauthier
+### Story:
+Mariam Ahmed
 ### Images
 Crystals: Mariam Ahmed
 
