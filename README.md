@@ -16,5 +16,7 @@ A **Crystal** is needed to restore each frequency:
 <img width="117" height="117" alt="image" src="https://github.com/user-attachments/assets/d816bc00-60eb-44b9-814a-f1bc94609ce4" />
 
 The wizard gives the protagonist a **Sword** to use during her dangerous adventure. 
+
 The protagonist goes on the adventure to collect **The 7 Healing Crystals**.
+
 The wizard then uses these **Crystals** to heal the protagonist.
