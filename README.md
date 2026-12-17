@@ -29,7 +29,7 @@ The wizard then uses these **Crystals** to heal the protagonist.
 ### Malaury Bauthier
 ### Story:
 Mariam Ahmed
-### Images
+### Images:
 Crystals: Mariam Ahmed
 
 Sad girl: https://static.vecteezy.com/system/resources/previews/078/890/314/non_2x/cartoon-8-bit-lady-girl-woman-female-sad-cry-sick-depress-unhappy-retro-design-vector.jpg
